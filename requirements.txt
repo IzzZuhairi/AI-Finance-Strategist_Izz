@@ -1,0 +1,7 @@
+yfinance
+matplotlib
+gradio
+transformers
+openai
+reportlab
+torch
